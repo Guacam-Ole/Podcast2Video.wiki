@@ -1,5 +1,5 @@
 # Podcast2Video 
-Podcast2Video (p2v) is a tool that creates a video file from any podcast using data from the RSS-Feed. p2v Requires ffmpeg. Please enter the path [into the configuration](https://github.com/OleAlbers/Podcast2Video/wiki/Configure) for the first start. Also the Appearance can be modified by the config file or by additional startup-Parameters.
+Podcast2Video (p2v) is a tool that creates a video file from any podcast using data from the RSS-Feed. p2v Requires ffmpeg. Please enter the path [into the configuration](https://github.com/OleAlbers/Podcast2Video/wiki/Configuration) for the first start. Also the Appearance can be modified by the config file or by additional startup-Parameters.
 
 ## System requirements
 p2v is written in dotnet.com and should work on all major platforms (Windows, Linux*ish)
