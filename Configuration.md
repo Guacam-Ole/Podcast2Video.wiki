@@ -1,5 +1,5 @@
 # Configure P2V
-Configuration can be done in the appsettings.json. The most important part is the `Ffmpeg`-Region. Simply add the path for the directory containing ffmpeg and you should be ready to go.
+Configuration can be done in the `appsettings.json`. The most important part is the `Ffmpeg`-Region. Simply add the path for the directory containing ffmpeg and you should be ready to go.
 
 ## Appearance
 Every visible Element can be modified. This takes place in the `Podcast`-Region. If you for example want to change the Font of an episode title simply change the following value:
