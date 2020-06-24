@@ -38,4 +38,8 @@ Invalid times will result in an error
 p2v <rss> -episode 131 -start 0:05:04 -finish 0:12:44
 ```
 
-
+### Use local files
+If you do not want do download the RSS and MP3-File from the podcast but instead want to use local files use the following parameters instead:
+```
+p2v -rss C:\\mypodcast.xml -mp3 C:\\myaudio.mp3
+```
