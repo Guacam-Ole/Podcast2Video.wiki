@@ -1,10 +1,11 @@
 # Podcast2Video 
 Podcast2Video (p2v) is a tool that creates a video file from any podcast using data from the RSS-Feed. p2v Requires ffmpeg. Please enter the path [into the configuration](https://github.com/OleAlbers/Podcast2Video/wiki/Configuration) for the first start. Also the Appearance can be modified by the config file or by additional startup-Parameters.
 
-## System requirements
+## Requirements
+### System requirements
 p2v is written in .netcore and should work on all major platforms (Windows, Linux*ish). In addition you need to have [ffmpeg](https://ffmpeg.org/download.html) installed
 
-## RSS - Requirements
+### RSS - Requirements
 Currently p2v expects that your rss-feed contains itunes-flags as well as podlove simple chapter (psc) - contents. We might add a wider range of options. Create an issue when your rss-feed does not work.
 
 ## Creating a video
@@ -38,8 +39,19 @@ Invalid times will result in an error
 p2v <rss> -episode 131 -start 0:05:04 -finish 0:12:44
 ```
 
+## Additional Options
 ### Use local files
 If you do not want do download the RSS and MP3-File from the podcast but instead want to use local files use the following parameters instead:
 ```
 p2v -rss C:\\mypodcast.xml -mp3 C:\\myaudio.mp3
 ```
+
+### Define Filename
+By default p2v will choose a filename according to the podcast and episode-title. But you can also define another filename. 
+```
+p2v <rss> -output mygreatvideo
+```
+The extension "mp4" will be added automatically
+
+### Debugging
+You can decide to export all temporary images to disk using the `-images` - option. If you need more detailled logging you can add the `-verbose` option.
