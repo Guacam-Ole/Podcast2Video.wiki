@@ -8,6 +8,10 @@ p2v is written in .netcore and should work on all major platforms (Windows, Linu
 ### RSS - Requirements
 Currently p2v expects that your rss-feed contains itunes-flags as well as podlove simple chapter (psc) - contents. We might add a wider range of options. Create an issue when your rss-feed does not work.
 
+## Statistics
+If you just need simple Statistics from your Feed use 
+`p2v <feed> -count`
+
 ## Creating a video
 The simplest way is to just call p2v with an url of the required podcast:
 
